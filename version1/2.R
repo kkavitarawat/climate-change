@@ -171,13 +171,13 @@ decade_chart <- ggplot(
   # Chart titles and labels
   
   labs(
-    title = "Global Temperature Anomaly: Decade Averages (1850-2025)",
+    title = "Global Temperature Anomaly: Decade Averages",
     
-    subtitle = "Mean annual temperature anomaly (°C) across 14 complete decades",
+    subtitle = "Mean annual temperature anomaly (°C)",
     
     x = "Decade",
     
-    y = "Average Temperature Departure (dataset units)",
+    y = "Average Temperature Departure (°C)",
     
     fill = "Time Period",
     
